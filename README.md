@@ -15,9 +15,6 @@ A professional Netflix analytics dashboard built using SQL and Power BI.
 - SQL
 - Power BI
 
- 📷 Dashboard Preview
-![Dashboard Preview](dashboard_preview.png)
-
  📌 Insights
 - Movies dominate Netflix content.
 - TV-MA is the most common rating.
